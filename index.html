@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rusty Hamster | Game Development Studio</title>
+    <style>
+        * {box-sizing: border-box;}
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: #fafafa;
+            color: #333;
+            margin: 0;
+            padding: 0;
+            display: grid;
+            place-items: center;
+            min-height: 100vh;
+        }
+
+        header {
+            position: relative;
+            width: 100%;
+            height: auto;
+            overflow: hidden;
+            z-index: 1;
+        }
+
+        /* Логотип */
+        img.logo {
+            width: 150px;
+            display: block;
+            margin: 0 auto 2rem;
+        }
+
+        /* Контент блока описания */
+        main {
+            max-width: 600px;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,.1);
+            background-color: white;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 2.5em;
+            margin-bottom: 1rem;
+        }
+
+        p {
+            line-height: 1.6;
+            margin-bottom: 1.5rem;
+        }
+
+        section.services {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            justify-content: space-evenly;
+        }
+
+        div.service-item {
+            flex-basis: calc(50% - 1rem); /* Два столбца */
+            padding: 1rem;
+            border-radius: 10px;
+            background-color: #fff;
+            box-shadow: 0 0 10px rgba(0,0,0,.1);
+            transition: transform .3s ease-in-out;
+        }
+
+        div.service-item:hover {
+            transform: scale(1.05);
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 2rem;
+            padding: 1rem;
+            background-color: #f7f7f7;
+            color: #555;
+        }
+
+        @media(max-width: 768px){
+            div.service-item{
+                flex-basis: 100%; /* Один столбец на мобильных устройствах */
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <img src="logo.png" alt="Rusty Hamster Logo" class="logo"/>
+    </header>
+    
+    <!-- Main Content -->
+    <main>
+        <h1>Rusty Hamster Studio</h1>
+        <p>We create games and visual effects for entertainment enthusiasts worldwide!</p>
+        
+        <!-- Services Section -->
+        <section class="services">
+            <div class="service-item">
+                <h2>Game Development</h2>
+                <p>From concept to launch, we bring your game ideas to life with our expertise in design, programming, and storytelling.</p>
+            </div>
+            
+            <div class="service-item">
+                <h2>Shaders & Effects</h2>
+                <p>Stunning visuals that make your project stand out. We craft custom shaders and eye-catching special effects tailored to your needs.</p>
+            </div>
+        </section>
+        
+        <!-- Contact Information -->
+        <footer>
+            <p>© 2025 Rusty Hamster Studios</p>
+            <address>
+                Email: contact@rustyhamster.studio<br/>
+                Website: www.rustyhamster.studio
+            </address>
+        </footer>
+    </main>
+</body>
+</html>
